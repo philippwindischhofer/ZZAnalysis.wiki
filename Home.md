@@ -1,0 +1,1 @@
+These pages contain a somewhat technical documentation of a Bayesian approach to event categorization, and how it integrates itself into the analysis workflow.
