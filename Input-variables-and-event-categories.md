@@ -15,10 +15,6 @@ Each section in the configuration file will have the following structure:
 nonperiodic_columns = var1; var2; [...]
 periodic_columns = var3; var4; [...]
 ```
+* The names of all variables are exactly as they appear in the ROOT Trees
 * The separation into nonperiodic (all variables except angles) and periodic variables (all angles) is necessary to ensure a proper encoding of the latter. Any periodic angle `var` that is used as input to the neural network is not passed directly, but encoded as the tuple `(sin(var), cos(var))`, which preserves the wrap-around at 2pi.
 * If you do not want to use the automatic selection, just create a new config file and fill it in the format above. Of course, one can also manually edit the configuration file generated through the BDT-based approach to fine-tune the variable selection.
-* 
-
-
-
-input parameter determination via BDTs, default selection, define event categories in the automated creation of the neural networks
