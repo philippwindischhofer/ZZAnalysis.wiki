@@ -1,0 +1,1 @@
+config file sweeper for hyperparameter optimization, single training, config files for input variables and hyperparameters, generated config files for the models
