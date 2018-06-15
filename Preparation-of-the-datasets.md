@@ -9,6 +9,8 @@ Next, if you will be interested in computing the systematic uncertainties induce
 * To create these files, run `python prepare_systematics.py PREPARED_ROOT`.
 
 Once these basic preparatory steps have been completed, the next step will be to extract the training, validation and test datasets and put them into the correct format. These steps are handled by [this Python script](https://github.com/philippwindischhofer/ZZAnalysis/blob/experimental/AnalysisStep/test/Python/prepare_workdir.py).
+* First, create a new folder that will hold the final training, validation and test datasets.
+* config file that specifies which files need to be split in which proportions etc.
 
 randomization, augmentation of the original trees with additional input variables (masked mzz, mela), preparation of the working directory, 
 
