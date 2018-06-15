@@ -6,6 +6,7 @@ _If you want to reproduce, use and / or extend the current framework, clone this
 
 A complete training and evaluation campaign consists of the following steps:
 
+0. [preparation of the directory structure](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Directory-structure)
 1. [selection of input variables and definition of event categories](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Input-variables-and-event-categories)
 2. [preparation of the training, validation and test data](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Preparation-of-the-datasets)
 3. [training an ensemble of neural networks for the computation of likelihood ratios](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Training)
