@@ -4,9 +4,9 @@ See [here] for a self-contained report about the subject, focusing more on the t
 
 A complete training and evaluation campaign consists of the following steps:
 
-1. determination of the input variables that are used and definition of the event categories
-2. preparation of the training, validation and test data
-3. training an ensemble of neural networks for the computation of likelihood ratios
-4. evaluating the trained networks on the complete dataset
-5. determination of the category priors
-6. performance evaluation
+1. [selection of input variables and definition of event categories](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Input-variables-and-event-categories)
+2. [preparation of the training, validation and test data](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Preparation-of-the-datasets)
+3. [training an ensemble of neural networks for the computation of likelihood ratios](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Training)
+4. [evaluating the trained networks on the complete dataset](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Application-of-neural-networks)
+5. [determination of the category priors](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Determination-of-category-priors)
+6. [performance evaluation](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Performance-evaluation)
