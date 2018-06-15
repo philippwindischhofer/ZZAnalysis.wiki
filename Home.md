@@ -13,3 +13,5 @@ A complete training and evaluation campaign consists of the following steps:
 4. [evaluating the trained networks on the complete dataset](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Application-of-neural-networks)
 5. [determination of the category priors](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Determination-of-category-priors)
 6. [performance evaluation](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Performance-evaluation)
+
+PS: many of the above steps assume access to a batch system. The controlling scripts were developed for and used with the T3 cluster at LLR, which uses HTCondor. If you will use this code elsewhere, you will have to adjust the path to the job submitter.
