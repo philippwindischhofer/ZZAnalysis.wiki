@@ -1,6 +1,12 @@
-neural networks:
-preprocessor chain of classes
-model chain of classes
-Trainer
-ConfigFileSweeper
-...
+The top-level training script is [SampleTraining.py](https://github.com/philippwindischhofer/ZZAnalysis/blob/experimental/AnalysisStep/test/Python/SampleTraining.py). Important classes that are used during the training are
+* [Trainer.py](https://github.com/philippwindischhofer/ZZAnalysis/blob/experimental/AnalysisStep/test/Python/trainlib/Trainer.py): the actual object that coordinates the training process
+* [Preprocessor.py](https://github.com/philippwindischhofer/ZZAnalysis/blob/experimental/AnalysisStep/test/Python/trainlib/Preprocessor.py): base class for any type of preprocessor that treats the raw data before it is passed to the network (both during training and evaluation)
+  * [FlexiblePCAWhiteningPreprocessor.py](https://github.com/philippwindischhofer/ZZAnalysis/blob/experimental/AnalysisStep/test/Python/trainlib/FlexiblePCAWhiteningPreprocessor.py): standard preprocessor for feedforward neural networks. Can access scalar variables as well as individual elements contained in lists (e.g. those coming from jet kinematics)
+  * [PCAWhiteningPreprocessor.py](https://github.com/philippwindischhofer/ZZAnalysis/blob/experimental/AnalysisStep/test/Python/trainlib/PCAWhiteningPreprocessor.py): stripped-down version, used by many preprocessors at the lowest level, performs the actual PCA whitening operation
+  * [RNNPreprocessor.py](https://github.com/philippwindischhofer/ZZAnalysis/blob/experimental/AnalysisStep/test/Python/trainlib/RNNPreprocessor.py): top-level preprocessor for recursive neural networks that also accept lists directly as inputs. Relies on [ListPreprocessor.py](https://github.com/philippwindischhofer/ZZAnalysis/blob/experimental/AnalysisStep/test/Python/trainlib/ListPreprocessor.py) for low-level tasks.
+  * [CombinedPreprocessor.py](https://github.com/philippwindischhofer/ZZAnalysis/blob/experimental/AnalysisStep/test/Python/trainlib/CombinedPreprocessor.py): preprocessor used for `CombinedModel`, combines both a `PCAWhiteningPreprocessor` for the scalar input variables as well as an `RNNPreprocessor` for the RNN part of the network
+* [Model.py](https://github.com/philippwindischhofer/ZZAnalysis/blob/experimental/AnalysisStep/test/Python/trainlib/Model.py): base class for any type of neural network model
+  * [SimpleModel.py](https://github.com/philippwindischhofer/ZZAnalysis/blob/experimental/AnalysisStep/test/Python/trainlib/SimpleModel.py): class that implements a simple feedforward network (also known as multilayer perceptron, MLP)
+  * [CombinedModel.py](https://github.com/philippwindischhofer/ZZAnalysis/blob/experimental/AnalysisStep/test/Python/trainlib/CombinedModel.py): more complicated model that combines an MLP and (several) LSTM networks and can therefore process both fixed-length and variable-length input
+* [ModelCollection.py](https://github.com/philippwindischhofer/ZZAnalysis/blob/experimental/AnalysisStep/test/Python/trainlib/ModelCollection.py): class that implements s_{c,c'} as a piecewise defined function, where each component is handled by a separate neural network
+* [ModelFactoryFullMassRangeDynamicInclusive.py](https://github.com/philippwindischhofer/ZZAnalysis/blob/experimental/AnalysisStep/test/Python/trainlib/ModelFactoryFullMassRangeDynamicInclusive.py): factory class that creates a complete set of `ModelCollection`s, i.e. all models that are needed for the proper functioning of the classification for a given set of event categories
