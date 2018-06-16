@@ -10,7 +10,7 @@ Next, if you will be interested in computing the systematic uncertainties induce
 
 Once these basic preparatory steps have been completed, the next step will be to extract the training, validation and test datasets and put them into the correct format. These steps are handled by [this Python script](https://github.com/philippwindischhofer/ZZAnalysis/blob/experimental/AnalysisStep/test/Python/prepare_workdir.py).
 * First, create a new folder `WORKDIR_ROOT` that will hold the final training, validation and test datasets.
-* The process will be controlled by a configuration file in the INI format which must be placed in the newly created folder. It will contain the information about training, validation and test dataset sizes (as percentages of the original samples). The configuration file will contain a section specifying general settings:
+* The process will be controlled by a configuration file `settings.conf` which must be placed in the newly created folder. It will contain the information about training, validation and test dataset sizes (as percentages of the original samples). The configuration file will contain a section specifying general settings:
 ```
 [Global]
 # global source dir for the files
@@ -28,8 +28,15 @@ train_val_split = 0.5; 0.5; [...] # split between the training and the validatio
 val_test_split = 0.75; 0.5; [...] # split between the validation and the testing section
 ```
 * With the config file in place, run `python prepare_workdir.py WORKDIR_ROOT`. This will create the following directory structure:
-
-
-randomization, augmentation of the original trees with additional input variables (masked mzz, mela), preparation of the working directory, 
-
-definition of event categories, determination of the input variables
+   * `WORKDIR_ROOT`
+      - `settings.conf`
+      - `training/`
+      - `validation/`
+      - `test/`
+      - `training_chunks/`
+      - `validation_chunks/`
+      - `test_chunks/`
+      - `trainval/`
+      - `temp/`
+* The folders `training`, `validation` and `test` will contain the respective datasets, extracted from the original files in the proportions set forth in the configuration file. The directories `training_chunks`, `validation_chunks` and `test_chunks` will hold their chunked versions. `trainval` holds the `hadd`ed version of `training` and `validation`. It is this latter form that will actually be useful for the training. `temp` can safely be deleted after the completion of these steps.
+* At this step, all preparatory steps have been completed, the working directory that holds the correctly formatted data is available, and the training can be started.
