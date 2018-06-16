@@ -17,7 +17,7 @@ A complete training and evaluation campaign consists of the following steps:
 
 See the following pages for an overview of the central code pieces:
 1. [control flow](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Control-flow)
-2. [https://github.com/philippwindischhofer/ZZAnalysis/wiki/Python-codebase](Python: training, application of the trained ensemble, determination of category priors)
+2. [Python: training, application of the trained ensemble, determination of category priors](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Python-codebase)
 3. [C++: performance evaluation](https://github.com/philippwindischhofer/ZZAnalysis/wiki/C---codebase)
 
 PS: many of the above steps assume access to a batch system. The controlling scripts were developed for and used with the T3 cluster at LLR, which uses HTCondor. If you use this code elsewhere, you will need to adjust the path to the job submitter.
