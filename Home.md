@@ -11,8 +11,9 @@ A complete training and evaluation campaign consists of the following steps:
 2. [preparation of the training, validation and test data](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Preparation-of-the-datasets)
 3. [training an ensemble of neural networks for the computation of likelihood ratios](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Training)
 4. [evaluating the trained networks on the complete dataset](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Application-of-neural-networks)
-5. [determination of the category priors](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Determination-of-category-priors)
-6. [performance evaluation](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Performance-evaluation)
+5. [calibration of the neural network output](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Calibration)
+6. [determination of the category priors](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Determination-of-category-priors)
+7. [performance evaluation](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Performance-evaluation)
 
 See the following pages for an overview of the central code pieces:
 1. control flow
