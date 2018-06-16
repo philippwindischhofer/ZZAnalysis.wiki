@@ -47,3 +47,5 @@ The resulting directory tree for a training campaign will be as follows, where e
     - `RUN2/`
         - `[...]`
     - `[...]`
+
+* `training` and `settings_training` will contain subdirectories, one for each neural network that is being trained. They will hold the settings for each neural network, the settings for its data preprocessing as well as the weights of the fully trained model.
