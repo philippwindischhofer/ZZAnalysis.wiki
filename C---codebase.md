@@ -1,6 +1,7 @@
-mainly the classes relevant for the application of the classification
-Mor18Classfier
-Mor18LIClassifier
-Combinators
-ModelFactory
-...
+The main folder that contains all classes for the usage of Bayesian classification in the ROOT / C++ environment of the analysis are located in [classlib](https://github.com/philippwindischhofer/ZZAnalysis/tree/experimental/AnalysisStep/test/classlib).
+
+The most important ones are:
+* [Classifier.cpp](https://github.com/philippwindischhofer/ZZAnalysis/blob/experimental/AnalysisStep/test/classlib/src/Classifier.cpp): base class for any type of event classification algorithm
+  * [Mor18Classifier.cpp](https://github.com/philippwindischhofer/ZZAnalysis/blob/experimental/AnalysisStep/test/classlib/src/Mor18Classifier.cpp): re-implementation of the currently used classification algorithm in a derived class (in the present analysis codebase, the classification is implemented merely as a module)
+  * [Mor18LIClassifier.cpp](https://github.com/philippwindischhofer/ZZAnalysis/blob/experimental/AnalysisStep/test/classlib/src/Mor18LIClassifier.cpp): Bayesian event classification (the "LI" in the name originally stood for "likelihood improved" - this is an historical accident, so to speak)
+* [MultiClassCombinator.cpp](https://github.com/philippwindischhofer/ZZAnalysis/blob/experimental/AnalysisStep/test/classlib/src/MultiClassCombinator.cpp): base class for any type 
