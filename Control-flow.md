@@ -1,0 +1,1 @@
+describe central shell scripts and which other pieces of code they call
