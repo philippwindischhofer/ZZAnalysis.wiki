@@ -6,11 +6,29 @@ Before any further steps can be started, the raw MC (and CR) data have to be pro
 These steps are handled by [this shell script](https://github.com/philippwindischhofer/ZZAnalysis/blob/experimental/AnalysisStep/test/Control/prepare_data.sh). Call it like `sh prepare_data.sh MC_ROOT MC_PREPARED_ROOT`. `MC_ROOT` is the root of the raw MC directory tree, `MC_PREPARED_ROOT` is am empty, already existing (!) directory that will contain the output. The output directory tree follows exactly that of the raw MC. This script will launch several jobs on the batch system specified in the script.
 
 Next, if you will be interested in computing the systematic uncertainties induced by the categorization (this will be done in the very last step), you need to run [prepare_systematics.py](https://github.com/philippwindischhofer/ZZAnalysis/blob/experimental/AnalysisStep/test/Python/prepare_systematics.py). This will create six duplicates of each MC file contained in the tree. These six files will correspond to variations (UP and DOWN) of the jet energy scale (`*_JEC_UP`, `*_JEC_DN`), the B-tagging scale factors (`*_BTag_UP`, `*_BTag_DN`) and the lepton energy scale (`*_LEC_UP`, `*_LEC_DN`).
-* To create these files, run `python prepare_systematics.py PREPARED_ROOT`.
+* To create these files, run `python prepare_systematics.py MC_PREPARED_ROOT`.
 
 Once these basic preparatory steps have been completed, the next step will be to extract the training, validation and test datasets and put them into the correct format. These steps are handled by [this Python script](https://github.com/philippwindischhofer/ZZAnalysis/blob/experimental/AnalysisStep/test/Python/prepare_workdir.py).
-* First, create a new folder that will hold the final training, validation and test datasets.
-* config file that specifies which files need to be split in which proportions etc.
+* First, create a new folder `WORKDIR_ROOT` that will hold the final training, validation and test datasets.
+* The process will be controlled by a configuration file in the INI format which must be placed in the newly created folder. It will contain the information about training, validation and test dataset sizes (as percentages of the original samples). The configuration file will contain a section specifying general settings:
+```
+[Global]
+# global source dir for the files
+source_dir = MC_PREPARED_ROOT
+root_file_name = ZZ4lAnalysis.root
+chunk_size = 10000000 
+```
+* Most entries should be self-explanatory. As part of the process, the training, validation and test datasets will be split into chunks with a size on disk of at most `chunk_size`. The value above corresponds to roughly 10MB. This will be important later during the computation of the values delivered by the neural networks.
+* For each file that is to be used during the training, the configuration file must contain a section like the following. Note: the name of the section will be the name of the resulting training dataset, it _need not_ be the name of an already existing file!
+```
+# this is to define the individual training datafiles and their relative composition
+[TRAINING_DATASET_NAME]
+source = FILE1; FILE2; [...] # files that contribute to this training dataset
+train_val_split = 0.5; 0.5; [...] # split between the training and the validation section
+val_test_split = 0.75; 0.5; [...] # split between the validation and the testing section
+```
+* With the config file in place, run `python prepare_workdir.py WORKDIR_ROOT`. This will create the following directory structure:
+
 
 randomization, augmentation of the original trees with additional input variables (masked mzz, mela), preparation of the working directory, 
 
