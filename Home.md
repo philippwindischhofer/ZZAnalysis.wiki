@@ -2,7 +2,7 @@ These pages contain a somewhat technical documentation of a Bayesian approach to
 
 See [here](https://github.com/philippwindischhofer/ZZAnalysis/blob/experimental/documentation.pdf) for a self-contained report about the subject, focusing more on the theoretical aspects rather than the actual implementation. 
 
-_If you want to reproduce, use and / or extend the current framework, clone this repository and check out the "experimental" branch._
+_See the [readme](https://github.com/philippwindischhofer/ZZAnalysis) file for installation instructions._
 
 Here are a couple of step-by-step tutorials, covering different situations:
 1. [example campaign: selecting the input variables](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Example-campaign:-input-variable-selection)
