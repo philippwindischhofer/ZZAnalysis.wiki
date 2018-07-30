@@ -38,7 +38,7 @@ mkdir /path/to/training_campaign
 ```
 8. calibrate the discriminants (i.e. estimate the distributions of the neural network outputs)
 ```
-./run_distributed_calibration.sh /path/to/training_campaign/ --MC_dir /path/to/training_data/
+./run_distributed_calibration.sh /path/to/training_campaign/ --workdir /path/to/training_data/
 ```
 9. determine the category priors
 ```
