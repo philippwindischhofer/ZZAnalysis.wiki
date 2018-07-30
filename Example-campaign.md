@@ -54,8 +54,7 @@ This completes the setting up of the Bayesian classifier and it is now ready to 
 
 11. assess the systematic uncertainties:
 ```
-/path/to/run_yields
-/path/to/run_systematics | example_systematics.txt
+./run_systematics.sh /path/to/training_campaign/run/ --engine $ENGINE
 ```
 
 12. use the produced files as input to the Higgs combination tool, following the steps described [here](https://gitlab.cern.ch/HZZ4l/Datacards13TeV/wikis/home)
