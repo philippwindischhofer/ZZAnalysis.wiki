@@ -51,10 +51,12 @@ This completes the setting up of the Bayesian classifier and it is now ready to 
 ```
 ./run_yields.sh /path/to/training_campaign/run/ --engine $ENGINE
 ```
+This will create a folder `yield_parameterization_$ENGINE` in the campaign directory, containing the fits and parameterizations of the yields.
 
 11. assess the systematic uncertainties:
 ```
 ./run_systematics.sh /path/to/training_campaign/run/ --engine $ENGINE
 ```
+This will create a folder `systematic_undertainties_$ENGINE` in the campaign directory, containing the needed files.
 
 12. use the produced files as input to the Higgs combination tool, following the steps described [here](https://gitlab.cern.ch/HZZ4l/Datacards13TeV/wikis/home)
