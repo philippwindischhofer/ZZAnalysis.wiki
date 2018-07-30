@@ -27,7 +27,7 @@ source = FILE1; FILE2; [...] # files that contribute to this training dataset
 train_val_split = 0.5; 0.5; [...] # split between the training and the validation section
 val_test_split = 0.75; 0.5; [...] # split between the validation and the testing section
 ```
-* With the config file in place, run `./prepare_workdir.sh --source /path/to/MC_180218_prepared --dest /path/to/training_data/`. This will create the following directory structure:
+* With the config file in place, run `./prepare_workdir.sh --source /path/to/MC_180218_prepared --dest /path/to/training_data/`. This will create the following directory structure in `/path/to/training_data/`:
    * `WORKDIR_ROOT`
       - `settings.conf`
       - `training/`
