@@ -10,6 +10,7 @@ Here are a couple of step-by-step tutorials, covering different situations:
 3. [example campaign: training with a fixed collection of input variables and network hyperparameters](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Example-campaign:-predefined-values-for-hyperparameters-and-input-variables)
 
 More in-depth information about the steps that are important are found on the following pages:
+
 0. [preparation of the directory structure](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Directory-structure)
 1. [selection of input variables and definition of event categories](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Input-variables-and-event-categories)
 2. [preparation of the training, validation and test data](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Preparation-of-the-datasets)
