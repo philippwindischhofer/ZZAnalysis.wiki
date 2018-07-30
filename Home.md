@@ -4,8 +4,12 @@ See [here](https://github.com/philippwindischhofer/ZZAnalysis/blob/experimental/
 
 _If you want to reproduce, use and / or extend the current framework, clone this repository and check out the "experimental" branch._
 
-A complete training and evaluation campaign consists of the following steps:
+Here are a couple of step-by-step tutorials, covering different situations:
+1. [example campaign: selecting the input variables](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Example-campaign:-input-variable-selection)
+2. [example campaign: determining the optimal hyperparameters to be used](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Example-campaign:-hyperparameter-sweep)
+3. [example campaign: training with a fixed collection of input variables and network hyperparameters](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Example-campaign:-predefined-values-for-hyperparameters-and-input-variables)
 
+More in-depth information about the steps that are important are found on the following pages:
 0. [preparation of the directory structure](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Directory-structure)
 1. [selection of input variables and definition of event categories](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Input-variables-and-event-categories)
 2. [preparation of the training, validation and test data](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Preparation-of-the-datasets)
@@ -14,11 +18,6 @@ A complete training and evaluation campaign consists of the following steps:
 5. [calibration of the neural network output](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Calibration)
 6. [determination of the category priors](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Determination-of-category-priors)
 7. [performance evaluation](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Performance-evaluation)
-
-Here are a couple of example campaigns, for different situations
-1. [example campaign: selecting the input variables](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Example-campaign:-input-variable-selection)
-2. [example campaign: determining the optimal hyperparameters to be used](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Example-campaign:-hyperparameter-sweep)
-3. [example campaign: training with a fixed collection of input variables and network hyperparameters](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Example-campaign:-predefined-values-for-hyperparameters-and-input-variables)
 
 See the following pages for an overview of the central code pieces:
 1. [control flow](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Control-flow)
