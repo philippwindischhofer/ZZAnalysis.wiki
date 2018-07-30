@@ -30,7 +30,7 @@ cp ../example_campaign/settings_workdir.conf /path/to/training_data/settings.con
 6. create a new folder for the actual training campaign and start the training, using already predetermined values for the hyperparameters and the input variables
 ```
 mkdir /path/to/training_campaign
-./run_distributed_training.sh /path/to/training_campaign/ --inputs ../example_campaign/example_inputs.conf --hyperpars ../example_campaign/example_hyperparameters.conf
+./run_distributed_training.sh /path/to/training_campaign/ --workdir /path/to/training_data/ --inputs ../example_campaign/example_inputs.conf --hyperpars ../example_campaign/example_hyperparameters.conf
 ```
 7. apply the fully trained networks to the MC files
 ```
