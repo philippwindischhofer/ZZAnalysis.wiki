@@ -15,7 +15,8 @@ A complete training and evaluation campaign consists of the following steps:
 6. [determination of the category priors](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Determination-of-category-priors)
 7. [performance evaluation](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Performance-evaluation)
 
-8. [example campaign](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Example-campaign)
+Here are a couple of example campaigns, for different situations
+1. [example campaign: training with a fixed collection of input variables and network hyperparameters](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Example-campaign)
 
 See the following pages for an overview of the central code pieces:
 1. [control flow](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Control-flow)
