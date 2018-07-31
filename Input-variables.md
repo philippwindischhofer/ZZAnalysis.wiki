@@ -1,6 +1,6 @@
 The first choice to be made is the definition of event categories. That is, each category must be assigned a name and a collection of events whose characteristics will _implicitly_ define the (intended composition of) the individual categories.
 
-The current setup uses a total of 11 categories that are used internally by the classification algorithm: `ZHMET`, `ZHh`, `ZHl`, `WHh`, `WHl`, `VBF`, `ttHh`, `ttHl`, `ggH`, `ZX`, `qq`. `ZX` and `qq` target the two dominant background sources coming from `Z+X` and `qq -> ZZ`.
+The current setup uses a total of 11 categories that are used internally by the classification algorithm: `ZHMET`, `ZHh`, `ZHl`, `WHh`, `WHl`, `VBF`, `ttHh`, `ttHl`, `ggH`, `ZX`, `qq`. `ZX` and `qq` target the two dominant background sources coming from `Z+X` and `qq -> ZZ`. See [here](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Event-categories) for instructions of how to change the definition of the event categories.
 
 In Bayesian classification, the likelihood ratio for all possible pairs of categories is computed. This computation can be based on a different set of event variables for every pair. These features can either be selected manually, or in an automatized way. The latter option trains a BDT to discriminate between events from a given pair, and selects as input variables those with the highest ranking in terms of their `fscore`, i.e. the number of times that this feature was used to implement a cut in the ensemble of trees.
 
