@@ -12,7 +12,7 @@ Here are a couple of step-by-step tutorials, covering different situations:
 More in-depth information about the steps that are important are found on the following pages:
 
 0. [preparation of the directory structure](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Directory-structure)
-1. [selection of input variables and definition of event categories](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Input-variables)
+1. [selection of input variables](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Input-variables) and [ definition of event categories](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Event-categories)
 2. [preparation of the training, validation and test data](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Preparation-of-the-datasets)
 3. [training an ensemble of neural networks for the computation of likelihood ratios](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Training)
 4. [evaluating the trained networks on the complete dataset](https://github.com/philippwindischhofer/ZZAnalysis/wiki/Application-of-neural-networks)
