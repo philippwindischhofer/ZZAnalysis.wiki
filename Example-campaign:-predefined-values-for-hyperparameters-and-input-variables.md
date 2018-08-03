@@ -25,7 +25,7 @@ cp ../example_campaign/settings_workdir.conf /path/to/training_data/settings.con
 ```
 5. prepare the reference values for the classification performance achieved by the currently used "greedy" algorithm ($LUMI is the integrated luminosity in fb^-1 for the reference)
 ```
-./make_legacy_references.sh /path/to/reference/ $LUMI
+./make_legacy_references.sh --dest /path/to/reference/ --source /path/to/training_data/ --lumi $LUMI
 ```
 6. create a new folder for the actual training campaign and start the training, using already predetermined values for the hyperparameters and the input variables
 ```
