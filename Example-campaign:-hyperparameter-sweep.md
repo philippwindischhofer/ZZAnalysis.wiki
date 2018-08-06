@@ -62,4 +62,14 @@ Then start the training, using the list of previously determined input variables
 
 This will create a number of run directories, one for each combination of hyperparameters.
 
-5. Once all the training jobs have been completed, open the Jupyter notebook `ZZAnalysis/AnalysisStep/test/Python/ModelCombiner.ipynb`. It allows to take the trained models with different hyperparameters and to keep only the best of each, also generating a configuration file for the hyperparameter settings. In the notebook, fill in the paths to the campaign directory / directories of the hyperparameter sweeps. In addition, specify the output directory for the hyperparameter config file and a new campaign directory that will hold the trained models for their corresponding optimal hyperparameter settings.
+5. Once all the training jobs have been completed, the script `ZZAnalysis/AnalysisStep/test/Python/ModelCombiner.py` needs to be run. It allows to take the trained models with different hyperparameters and to keep only the best of each, also generating a configuration file for the hyperparameter settings.
+Run it as follows:
+```
+python ZZAnalysis/AnalysisStep/test/Python/ModelCombiner.py /path/to/training_campaign /path/to/output_campaign
+```
+where `output_campaign` is the path to where the models with optimized hyperparameters should be placed.
+
+In case the hyperparameter sweep involves more than a single training campaign, multiple directories can be passed to `ModelCombiner`:
+```
+python ZZAnalysis/AnalysisStep/test/Python/ModelCombiner.py /path/to/training_campaign_1 [...] /path/to/training_campaign_n /path/to/output_campaign
+```
