@@ -17,3 +17,8 @@ mkdir /path/to/MC_180218_prepared/
 ./run_input_feature_selection.sh --dest /path/to/output/folder/ --name $NAME --workdir /path/to/training_data/ --threshold $THRESHOLD --mela
 ```
 Here, `$NAME` is the name by which this selection of input variables should be referenced, `$THRESHOLD` is a numerical value between 0.0 and 1.0, controlling how "tight" the selection should be (a value of 1.0 automatically accepts *all* available input variables, a value of 0.0 accepts none). The option `--mela` also allows kinematic discriminants as input parameters.
+
+4. plot the input feature selection ("QR-Code plot"):
+```
+./run_input_feature_plotting.sh --dest /path/to/output/folder/ --name $NAME
+```
