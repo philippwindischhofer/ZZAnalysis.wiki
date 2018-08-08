@@ -43,7 +43,7 @@ mkdir $CAMPAIGN_DIR
 ```
 9. determine the category priors
 ```
-./run_distributed_bayesian_prior_optimization.sh $CAMPAIGN_DIR --engine $ENGINE --ref $LEGACY_REF_DIR
+./run_distributed_bayesian_prior_optimization.sh $CAMPAIGN_DIR --engine $ENGINE --ref $LEGACY_REF_DIR --lumi $LUMI
 ```
 10. generate the plots for the category signal composition (if needed)
 ```
