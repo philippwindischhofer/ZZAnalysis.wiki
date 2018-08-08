@@ -68,4 +68,4 @@ This will create a folder `yield_parameterization_$ENGINE` in the campaign direc
 ```
 This will create a folder `systematic_uncertainties_$ENGINE` in the campaign directory, containing the needed files.
 
-14. use the produced files as input to the Higgs combination tool, following the steps described [here](https://gitlab.cern.ch/HZZ4l/Datacards13TeV/wikis/home)
+14. use the produced files as input to the Higgs combination tool, following the steps described [here](https://gitlab.cern.ch/phwindis/Datacards13TeV)
